@@ -6,8 +6,10 @@
 
 <p align="center">
   <sup>1</sup>Department of Civil, Construction, and Environmental Engineering, North Carolina State University, Raleigh, NC, 27606, USA<br>
-  <sup>2</sup>Biological and Agricultural Engineering, North Carolina State University, Raleigh, NC, 27606, USA<br>
-  <sup>3</sup>Department of Crop and Soil Sciences, North Carolina State University, Raleigh, NC, 27606, USA
+  <sup>2</sup>School for Environment and Sustainability, University of Michigan, Ann Arbor, MI 48103, USA<br>
+  <sup>3</sup>National Centers for Coastal Ocean Science, National Oceanic and Atmospheric Administration, Seattle, WA 98115, USA<br>
+  <sup>4</sup>LimnoTech, 501 Avis Drive, Ann Arbor, MI 48108, USA<br>
+  <sup>5</sup>Department of Crop and Soil Sciences, North Carolina State University, Raleigh, NC, 27606, USA
 </p>
 
 
@@ -20,6 +22,7 @@
 ## About The Project
 
 **Abstract**
+
 Characterizing how aquatic ecosystems respond to nutrient load reductions is critical for developing effective eutrophication mitigation strategies. Such load-response relationships, often graphically represented as response curves (RCs), are typically developed from individual water quality models. However, there is growing interest in multi-model approaches to better capture ecosystem behavior and uncertainty. Here, we present a framework for ensemble RC development that integrates multiple models using a weighted, probabilistic approach that characterizes predictive-error and hydro-meteorological uncertainties. We apply this framework to harmful algal blooms (HABs) in the western basin of Lake Erie, U.S., using three statistical and two mechanistic models. The resulting ensemble RC reflects realistic system-scale HAB load-response behavior, broadly reproducing observed bloom dynamics and remaining robust across alternative combinations of contributing models. Our results suggest that a spring (March-July) total bioavailable phosphorus target load of 45 metric tons per month will likely achieve mild HAB conditions in most years. More broadly, we assess the probability of achieving these mild HAB conditions across a range of nutrient loading rates. Overall, this work presents a robust, integrative assessment of nutrient-management targets and associated uncertainties in Lake Erie, while also offering a transferable multi-model ensemble framework for other aquatic systems.
 
 ### Data and Resources
