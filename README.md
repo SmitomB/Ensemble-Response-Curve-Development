@@ -80,7 +80,7 @@ The codes in this project are developed in R environment. To install and run R a
 
 The script automatically installs any required packages that are missing
 (`tidyverse`, `zoo`, `psych`, `readxl`, `loo`, `reshape2`, `gridExtra`, `truncnorm`,
-`rstan`, `matrixStats`, `bayesplot`, `metR`, `knitr`, `kableExtra`) on first run. By default it loads the
+`rstan`, `matrixStats`, `bayesplot`, `knitr`, `kableExtra`) on first run. By default it loads the
 pre-fit Bayesian model saved in `Data/model_fit_HBM0402_STAN.rds` rather than
 re-fitting the Stan model, which is slow; the code to re-fit is present but
 commented out.
