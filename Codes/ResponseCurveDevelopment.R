@@ -171,6 +171,7 @@ generated quantities {
 
 # ------------------------------------------------------------------------------
 # HBM run
+# ------------------------------------------------------------------------------
 
 # Number of iterations
 N_itr <- 10000
@@ -178,6 +179,16 @@ N_itr <- 10000
 ## Uncomment and run the codes, if HBM needs to be developed again. 
 ## Note: results might be slightlydifferent from the author's results 
 ## presented in the associated journal article.
+
+# # UW (Model 5) excluded: only 3 obs-pred pairs
+# input_df <- Pred_data_BCBC[Pred_data_BCBC$Model %in% 1:4, ]
+# data_inp <- list(
+#   N        = nrow(input_df),
+#   N_mod    = length(unique(input_df$Model)),
+#   t_y_obs  = input_df$obs,
+#   t_y_pred = input_df$pred_val,
+#   mod      = input_df$Model
+#  )
 
 # # Start time for model run
 # start.time <- Sys.time()
