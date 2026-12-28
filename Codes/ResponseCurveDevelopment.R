@@ -177,7 +177,7 @@ generated quantities {
 N_itr <- 10000
 
 ## Uncomment and run the codes, if HBM needs to be developed again. 
-## Note: results might be slightlydifferent from the author's results 
+## Note: results might be slightly different from the author's results 
 ## presented in the associated journal article.
 
 # # UW (Model 5) excluded: only 3 obs-pred pairs
