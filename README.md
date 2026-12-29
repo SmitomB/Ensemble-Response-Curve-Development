@@ -1,15 +1,16 @@
 <h1 align="center">A Multi-Model Ensemble to Characterize Nutrient Load-Response Relationships in Lakes</h1>
 
 <p align="center">
-  <strong>Smitom S. Borah<sup>1</sup>, Yu-Chen Wang<sup>2</sup>, Alexandria G. Hounshell<sup>3</sup></strong>, Derek Schlea<sup>4</sup></strong>, Serghei A. Bocaniov<sup>5</sup></strong>, Donald Scavia<sup>2</sup></strong>, Daniel R. Obenour<sup>1</sup></strong>
+  <strong>Smitom S. Borah<sup>1</sup>, Yu-Chen Wang<sup>2</sup>, Alexandria G. Hounshell<sup>3</sup></strong>, Derek Schlea<sup>4</sup></strong>, Serghei A. Bocaniov<sup>5</sup></strong>, Donald Scavia<sup>6</sup></strong>, Daniel R. Obenour<sup>1</sup></strong>
 </p>
 
 <p align="center">
   <sup>1</sup>Department of Civil, Construction, and Environmental Engineering, North Carolina State University, Raleigh, NC, 27606, USA<br>
-  <sup>2</sup>School for Environment and Sustainability, University of Michigan, Ann Arbor, MI 48103, USA<br>
+  <sup>2</sup>No. 18, Ln. 8, Minxiang First Street, East Dist., Hsinchu City 300, Taiwan<br>
   <sup>3</sup>National Centers for Coastal Ocean Science, National Oceanic and Atmospheric Administration, Seattle, WA 98115, USA<br>
   <sup>4</sup>LimnoTech, 501 Avis Drive, Ann Arbor, MI 48108, USA<br>
-  <sup>5</sup>Department of Crop and Soil Sciences, North Carolina State University, Raleigh, NC, 27606, USA
+  <sup>5</sup>Ecohydrology Research Group, Department of Earth and Environmental Sciences, University of Waterloo, Waterloo, ON N2L 3G1, Canada<br>
+  <sup>6</sup>School for Environment and Sustainability, University of Michigan, Ann Arbor, MI 48103, USA
 </p>
 
 
