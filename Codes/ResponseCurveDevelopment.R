@@ -14,7 +14,7 @@ cat("\014"); rm(list = ls(all = TRUE)); graphics.off()
 # Load packages
 my_packages <- c("tidyverse", "zoo", "psych", "readxl", "loo", "reshape2",
                  "gridExtra", "truncnorm", "rstan", "matrixStats", "bayesplot",
-                 "metR", "knitr", "kableExtra")
+                 "knitr", "kableExtra")
 
 ## If any package was not installed
 missing <- my_packages[!(my_packages %in% rownames(installed.packages()))]
